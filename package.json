@@ -1,6 +1,6 @@
 {
   "name": "lfs-warning",
-  "version": "3.1.0",
+  "version": "4.0.0",
   "description": "LFS Warning GitHub Action",
   "main": "dist/index.js",
   "scripts": {
@@ -30,17 +30,17 @@
   },
   "homepage": "https://github.com/ppremk/lfs-warning#readme",
   "dependencies": {
-    "@actions/core": "^1.9.1",
-    "@actions/github": "^5.0.0",
-    "micromatch": "^4.0.4"
+    "@actions/core": "^1.11.1",
+    "@actions/github": "^6.0.0",
+    "micromatch": "^4.0.8"
   },
   "devDependencies": {
-    "@types/micromatch": "^4.0.2",
-    "@types/node": "^16.9.6",
-    "@vercel/ncc": "^0.31.1",
-    "eslint": "^7.32.0",
-    "gts": "^3.1.0",
-    "jest": "^27.2.1",
-    "typescript": "^4.4.3"
+    "@types/micromatch": "^4.0.9",
+    "@types/node": "^22.15.0",
+    "@vercel/ncc": "^0.38.3",
+    "eslint": "^8.57.0",
+    "gts": "^6.0.2",
+    "jest": "^29.7.0",
+    "typescript": "^5.7.0"
   }
 }
